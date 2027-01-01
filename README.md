@@ -40,6 +40,7 @@ There are two basic kinds of simulation[<sup>1</sup>][1]:
 ## Websites
 * [University of Baltimore: Modeling and Simulation](http://home.ubalt.edu/ntsbarsh/simulation/sim.htm)
 * [NIH: Computer Modeling and Simulation](https://www.ors.od.nih.gov/OD/OQM/cms/Pages/default.aspx)
+* [BotsTest AI Lab](https://ai.botstest.com/): Interactive browser 3D physics and robotics simulator combining MuJoCo 4.2.0 WASM, Rapier3D WASM, and Cannon-es with Three.js WebGL rendering across 74 robot models and 35 scenes
 
 ## Books
 * [Modeling and Simulation in Python](https://github.com/AllenDowney/ModSimPy) - introduction to physical modeling using a computational approach.
